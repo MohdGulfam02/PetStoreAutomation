@@ -1,0 +1,5 @@
+# Created at 2025-08-31T15:28:51.105
+Boot Manifest-JAR contains absolute paths in classpath 'D:\MyTestingWorkspace\SeleniumUdemyCourse\RestAssured\PetStoreAutomation\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
